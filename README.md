@@ -227,18 +227,6 @@ User Message 1
         └── Assistant Reply 2B
 ```
 
-## Future Improvements
-
-- [ ] Implement actual Google Generative AI integration
-- [ ] Add real-time messaging using WebSockets
-- [ ] Implement user profiles and preferences
-- [ ] Add conversation sharing capabilities
-- [ ] Implement search functionality for conversations
-- [ ] Add conversation export (PDF, JSON)
-- [ ] Rate limiting and usage analytics
-- [ ] Support for multiple AI models
-- [ ] Conversation tagging and organization
-- [ ] Mobile app support
 
 ## Troubleshooting
 
@@ -268,9 +256,8 @@ To contribute to this project:
 3. Test thoroughly
 4. Submit a pull request
 
-## Support
-
-For issues or questions, please check the project structure and ensure all dependencies are properly installed.
+## Author
+[Nidha Ahmed Mohammad]([https://www.example.com](https://www.linkedin.com/in/nidhaahmed))
 
 ---
 
