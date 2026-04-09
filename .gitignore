@@ -98,3 +98,6 @@ yarn-error.log
 *.tmp
 temp/
 tmp/
+
+# Ignore nested Django settings file
+chatgpt_db_design/chatgpt_db_design/settings.py
