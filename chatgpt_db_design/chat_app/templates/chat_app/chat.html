@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+{% load static %}
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="csrf-token" content="{{ csrf_token }}">
+    <title>ChatGPT Clone</title>
+    <link rel="stylesheet" href="{% static 'chat_app/styles.css' %}">
+</head>
+
+<body>
+    <div class="app">
+        <!-- Sidebar -->
+        <div class="sidebar">
+            <div class="sidebar-header">
+                <button id="new-chat-btn" class="new-chat-btn">+ New Chat</button>
+            </div>
+            <div class="conversations-list" id="conversations-list">
+                <div class="empty-state">No chats yet. Start a new chat.</div>
+            </div>
+        </div>
+
+        <!-- Main Chat Area -->
+        <div class="main-chat">
+            <div class="chat-header">
+                <h2 id="conversation-title">Select a conversation</h2>
+                <button id="logout-btn" class="logout-btn">Logout</button>
+            </div>
+            <div class="chat-messages" id="chat-messages">
+                <div class="welcome-message">
+                    <h3>Welcome to ChatGPT Clone</h3>
+                    <p>Select a conversation from the sidebar or start a new chat.</p>
+                </div>
+            </div>
+            <div class="chat-input">
+                <div class="input-container">
+                    <textarea id="message-input" placeholder="Type your message here..." rows="1"></textarea>
+                    <button id="send-btn" class="send-btn">Send</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Loading overlay -->
+    <div id="loading-overlay" class="loading-overlay" style="display: none;">
+        <div class="loading-spinner"></div>
+    </div>
+
+    <script src="{% static 'chat_app/script.js' %}"></script>
+</body>
+
+</html>

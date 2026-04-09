@@ -1,0 +1,100 @@
+# Virtual Environment
+venv/
+env/
+ENV/
+.venv
+.env
+.env.local
+.env.*.local
+
+# Python Cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Django
+*.log
+db.sqlite3
+db.sqlite3-journal
+/media
+/staticfiles
+/static/admin
+/static/rest_framework
+*.pot
+
+# IDE and Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+.project
+.pydevproject
+.settings/
+*.sublime-project
+*.sublime-workspace
+.atom/
+.c9/
+*.iml
+*.iws
+*.ipr
+
+# Package Installation
+*.egg-info/
+dist/
+build/
+pip-log.txt
+pip-delete-this-directory.txt
+.tox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+.hypothesis/
+.pytest_cache/
+
+# OS Files
+Thumbs.db
+.AppleDouble
+.LSOverride
+.TemporaryItems
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+
+# Testing
+.pytest_cache/
+htmlcov/
+
+# Compiled Files
+*.class
+*.jar
+*.exe
+*.dll
+*.so
+
+# IDE Specific
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Node modules (if using npm)
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Git
+.git/
+
+# Misc
+*.orig
+*.rej
+.config
+*.bak
+*.tmp
+temp/
+tmp/
